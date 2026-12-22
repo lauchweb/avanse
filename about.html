@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>About - Avanse</title>
+
+  <meta name="description" content="Get to know Avanse.">
+
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Anou Avanse">
+  <meta name="theme-color" content="#FAF9F5">
+  <meta name="color-scheme" content="light">
+
+  <link rel="canonical" href="https://avanse.mu/about.html">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%2320211E'/%3E%3Crect x='14' y='14' width='12' height='12' fill='%23FAF9F5'/%3E%3C/svg%3E">
+
+  <!-- Social sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Avanse">
+  <meta property="og:title" content="About Avanse - Anou AVANse">
+  <meta property="og:description" content="Some things need someone to bring it all together.">
+  <meta property="og:url" content="https://avanse.mu/about.html">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="About Avanse - Anou AVANse">
+  <meta name="twitter:description" content="Some things need someone to bring it all together.">
+
+  <style>
+    :root {
+      --background: #F8FAFC;
+      --foreground: #344B63;
+      --muted: #687D91;
+      --font: Arial, Helvetica, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      min-height: 100%;
+      background: var(--background);
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      background: var(--background);
+      color: var(--foreground);
+      font-family: var(--font);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Page layout */
+
+    .page {
+      min-height: 100vh;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      padding: 28px 40px 20px;
+    }
+
+    /* Header */
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -1.8px;
+      line-height: 1;
+    }
+
+    /* Square home button */
+
+    .menu {
+      width: 32px;
+      height: 32px;
+      background: var(--foreground);
+      display: grid;
+      place-items: center;
+    }
+
+    .menu-inner {
+      width: 10px;
+      height: 10px;
+      background: var(--background);
+    }
+
+    .menu:hover {
+      opacity: .75;
+    }
+
+    /* Main content */
+
+    main {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px 0;
+    }
+
+    .about-content {
+      max-width: 650px;
+      width: 100%;
+    }
+
+    .about-title {
+      font-size: clamp(36px, 5vw, 58px);
+      line-height: 1.08;
+      font-weight: 700;
+      letter-spacing: -2.5px;
+      margin: 0 0 24px;
+    }
+
+    .about-description {
+      max-width: 520px;
+      margin: 0 auto;
+      font-size: 16px;
+      line-height: 1.8;
+      color: var(--muted);
+    }
+
+    .about-description p {
+      margin: 0 0 16px;
+    }
+
+    /* Contact link */
+
+    .contact-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-top: 12px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--foreground);
+      text-decoration: none;
+    }
+
+    .contact-link span {
+      transition: transform 180ms ease;
+    }
+
+    .contact-link:hover span {
+      transform: translateX(4px);
+    }
+
+    /* Footer */
+
+    footer {
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      font-size: 12px;
+      color: var(--muted);
+      padding-top: 18px;
+      border: none;
+    }
+
+    /* Mobile */
+
+    @media (max-width: 600px) {
+      .page {
+        padding: 22px 22px 18px;
+      }
+
+      .brand {
+        font-size: 29px;
+      }
+
+      .about-title {
+        letter-spacing: -1.8px;
+      }
+
+      .about-description {
+        font-size: 15px;
+      }
+    }
+
+    /* Accessibility */
+
+    @media (prefers-reduced-motion: reduce) {
+      .contact-link span {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="page">
+
+    <!-- Header -->
+
+    <header class="header">
+
+      <a href="index.html"
+         class="brand"
+         aria-label="Avanse home">
+        Avanse
+      </a>
+
+      <a href="index.html"
+         class="menu"
+         aria-label="Back to home"
+         title="Home">
+        <span class="menu-inner"></span>
+      </a>
+
+    </header>
+
+    <!-- About content -->
+
+    <main>
+
+      <section class="about-content">
+
+        <h1 class="about-title">
+          Some things need someone to bring it all together.
+        </h1>
+
+        <div class="about-description">
+
+          <p>
+            Every project has its own moving parts. People,
+            places, decisions and details, often happening
+            at the same time.
+          </p>
+
+          <p>
+            AVANSE takes care of bringing these together.
+            Working alongside the people involved, keeping
+            things connected and seeing the project through
+            to the moment it is ready.
+          </p>
+
+          <p>
+            The idea, the expertise and the creation belong
+            to those behind the project. Our place is in
+            making sure everything comes together.
+          </p>
+
+          <a href="mailto:talk@avanse.mu" class="contact-link">
+            Get in touch <span aria-hidden="true">→</span>
+          </a>
+
+        </div>
+
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+      <span>© 2026 Avanse. All rights reserved.</span>
+    </footer>
+
+  </div>
+
+</body>
+</html>
