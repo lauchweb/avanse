@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Anou AVANse - Official Website</title>
+
+  <meta name="description" content="Avanse works alongside businesses to bring clarity to projects, keep people aligned and turn plans into progress. Thoughtful, hands-on project management with a commitment to getting things done.">
+
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Anou Avanse">
+  <meta name="theme-color" content="#FAF9F5">
+  <meta name="color-scheme" content="light">
+
+  <link rel="canonical" href="https://avanse.mu/">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%2320211E'/%3E%3Crect x='14' y='14' width='12' height='12' fill='%23FAF9F5'/%3E%3C/svg%3E">
+
+  <!-- Social sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Avanse">
+  <meta property="og:title" content="Anou AVANse - Official Website">
+  <meta property="og:description" content="Good projects need good people behind them. We work alongside businesses to keep projects moving and turn plans into progress.">
+  <meta property="og:url" content="https://avanse.mu/">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Anou AVANse - Official Website">
+  <meta name="twitter:description" content="Thoughtful, hands-on project management. We work alongside businesses to get things moving.">
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Anou Avanse",
+    "alternateName": "Avanse",
+    "url": "https://avanse.mu/",
+    "description": "Project management and outsourced project management services."
+  }
+  </script>
+
+  <style>
+    :root {
+      --background: #FAF9F5;
+      --foreground: #20211E;
+      --muted: #62625B;
+      --line: #E6E3DC;
+      --font: Arial, Helvetica, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--background);
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--background);
+      color: var(--foreground);
+      font-family: var(--font);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .page {
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      padding: 28px 40px 20px;
+    }
+
+    /* Header */
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -1.8px;
+      line-height: 1;
+    }
+
+    .menu {
+      width: 32px;
+      height: 32px;
+      padding: 0;
+      border: none;
+      background: var(--foreground);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+    }
+
+    .menu-inner {
+      width: 10px;
+      height: 10px;
+      background: var(--background);
+    }
+
+    .menu:hover {
+      opacity: .75;
+    }
+
+    /* Main content */
+
+    main {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px 0;
+    }
+
+    .hero-content {
+      max-width: 720px;
+    }
+
+    .hero-title {
+      font-size: clamp(36px, 5vw, 58px);
+      line-height: 1.08;
+      font-weight: 700;
+      letter-spacing: -2.5px;
+      margin: 0 0 18px;
+    }
+
+    .hero-description {
+      max-width: 440px;
+      margin: 0 auto;
+      font-size: 16px;
+      line-height: 1.7;
+      color: var(--muted);
+      font-weight: 400;
+    }
+
+    /* About page */
+
+    .about {
+      max-width: 650px;
+      width: 100%;
+      text-align: left;
+    }
+
+    .about-label {
+      color: var(--muted);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 28px;
+    }
+
+    .about h1 {
+      font-size: clamp(34px, 5vw, 52px);
+      letter-spacing: -2px;
+      line-height: 1.1;
+      margin: 0 0 30px;
+    }
+
+    .about p {
+      font-size: 17px;
+      color: var(--muted);
+      line-height: 1.8;
+      margin: 0 0 20px;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 24px;
+      font-size: 14px;
+      font-weight: 600;
+      border-bottom: 1px solid var(--foreground);
+      padding-bottom: 5px;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    /* Footer */
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding-top: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .footer-brand {
+      color: var(--foreground);
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: -.5px;
+    }
+
+    /* Responsive */
+
+    @media (max-width: 600px) {
+      .page {
+        padding: 22px 22px 18px;
+      }
+
+      .brand {
+        font-size: 29px;
+      }
+
+      .hero-title {
+        letter-spacing: -1.8px;
+      }
+
+      .hero-description {
+        font-size: 15px;
+        max-width: 320px;
+      }
+
+      .about p {
+        font-size: 16px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="page">
+
+    <header class="header">
+      <a href="/" class="brand" aria-label="Avanse home">
+        Avanse
+      </a>
+
+      <button
+        class="menu"
+        id="menuButton"
+        aria-label="About Avanse"
+        title="About"
+        type="button">
+        <span class="menu-inner"></span>
+      </button>
+    </header>
+
+    <main>
+
+      <!-- Home -->
+      <section class="hero-content" id="homePage">
+        <h1 class="hero-title">Projects, moving.</h1>
+
+        <p class="hero-description">
+          We bring people, plans and details together —
+          and keep the work moving.
+        </p>
+      </section>
+
+      <!-- About -->
+      <section class="about" id="aboutPage" hidden>
+        <div class="about-label">A little about us</div>
+
+        <h1>Good work happens when people move together.</h1>
+
+        <p>
+          We believe projects deserve more than good intentions.
+          They need attention, clear thinking and people who take
+          responsibility.
+        </p>
+
+        <p>
+          Avanse works alongside businesses to organise,
+          coordinate and move projects forward. We get involved,
+          stay close to the work and follow things through.
+        </p>
+
+        <p>
+          No unnecessary complications. Just thoughtful
+          project management and a genuine commitment
+          to getting things done.
+        </p>
+
+        <a href="/" class="back-link">Back home</a>
+      </section>
+
+    </main>
+
+    <footer>
+      <a href="/" class="footer-brand">Avanse</a>
+      <span>© 2026 Avanse. All rights reserved.</span>
+    </footer>
+
+  </div>
+
+  <script>
+    const homePage = document.getElementById("homePage");
+    const aboutPage = document.getElementById("aboutPage");
+    const menuButton = document.getElementById("menuButton");
+
+    function renderPage() {
+      const isAbout = window.location.hash === "#about";
+
+      homePage.hidden = isAbout;
+      aboutPage.hidden = !isAbout;
+
+      document.title = isAbout
+        ? "About Avanse - Anou Avanse"
+        : "Anou AVANse - Official Website";
+    }
+
+    menuButton.addEventListener("click", () => {
+      window.location.hash = "about";
+    });
+
+    window.addEventListener("hashchange", renderPage);
+
+    renderPage();
+  </script>
+
+</body>
+</html>
